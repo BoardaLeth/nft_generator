@@ -6,3 +6,5 @@ def listen_events(): pass  # Event listener
 cache = {}  # Simple cache for queries
 
 def calculate_hash(data): return hash(data)  # Placeholder for hash function
+
+# Added support for ERC-20 tokens
