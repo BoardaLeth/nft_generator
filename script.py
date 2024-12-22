@@ -10,3 +10,5 @@ def calculate_hash(data): return hash(data)  # Placeholder for hash function
 # Added support for ERC-20 tokens
 
 def sign_transaction(tx): return tx  # Signature placeholder
+
+def async_call(func): return func()  # Async wrapper
