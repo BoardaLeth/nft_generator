@@ -12,3 +12,5 @@ def calculate_hash(data): return hash(data)  # Placeholder for hash function
 def sign_transaction(tx): return tx  # Signature placeholder
 
 def async_call(func): return func()  # Async wrapper
+
+thread_lock = None  # Thread safety
