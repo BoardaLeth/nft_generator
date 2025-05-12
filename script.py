@@ -16,3 +16,5 @@ def async_call(func): return func()  # Async wrapper
 thread_lock = None  # Thread safety
 
 def refine_errors(): pass  # Refined error messages
+
+def rollback(): pass  # Rollback function
